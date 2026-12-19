@@ -10,19 +10,10 @@
 # Cairns, C., & Somerfield, D. (2017, January 5). The basics of web application security. Martin
 # Fowler. https://martinfowler.com/articles/web-security-basics.html
 # DORA. (n.d.). Capabilities: Pervasive security. https://dora.dev/capabilities/pervasive-security/
-# Dunham, R. (2020, May 6). Information security policies: Why they are important to your
-organization. Linford & Company LLP. https://linfordco.com/blog/information-security
--policies/
-# Fortinet. (2026). What is authentication, authorization, and accounting (AAA) security?
-https://www.fortinet.com/resources/cyberglossary/aaa-security
-# Fortra. (2024, October 23). Understanding the Zero Trust security model to safeguard digital
-infrastructure. https://www.fortra.com/blog/understanding-zero-trust-security-model-safeguard-digital-infrastructure
-# Gaynor, A. (2018, November 15). The Internet has a huge C/C++ problem and developers don’t
-want to deal with it. VICE. https://www.vice.com/en/article/the-internet-has-a-huge-cc-problem-and-developers-dont-want-to-deal-with-it/
-# Microsoft. (2025, June 19). Modern C++ best practices for exceptions and error handling.
-Microsoft Learn. https://learn.microsoft.com/en-us/cpp/cpp/errors-and-exception-handling-modern-cpp?view=msvc-180
-# Palo Alto Networks. (2026). What is defense-in-depth? https://www.paloaltonetworks.com
-/cyberpedia/what-is-defense-in-depth
-# Seacord, R. (2018, May 2). Top 10 secure coding practices. Carnegie Mellon University Software
-Engineering Institute. https://web.archive.org/web/20251029033703/https://wiki.sei.
-edu/confluence/display/seccode/Top+10+Secure+Coding+Practices?focusedCommentId=88044413
+# Dunham, R. (2020, May 6). Information security policies: Why they are important to your organization. Linford & Company LLP. https://linfordco.com/blog/information-security-policies/
+# Fortinet. (2026). What is authentication, authorization, and accounting (AAA) security? https://www.fortinet.com/resources/cyberglossary/aaa-security
+# Fortra. (2024, October 23). Understanding the Zero Trust security model to safeguard digital infrastructure. https://www.fortra.com/blog/understanding-zero-trust-security-model-safeguard-digital-infrastructure
+# Gaynor, A. (2018, November 15). The Internet has a huge C/C++ problem and developers don’t want to deal with it. VICE. https://www.vice.com/en/article/the-internet-has-a-huge-cc-problem-and-developers-dont-want-to-deal-with-it/
+# Microsoft. (2025, June 19). Modern C++ best practices for exceptions and error handling. Microsoft Learn. https://learn.microsoft.com/en-us/cpp/cpp/errors-and-exception-handling-modern-cpp?view=msvc-180
+# Palo Alto Networks. (2026). What is defense-in-depth? https://www.paloaltonetworks.com/cyberpedia/what-is-defense-in-depth
+# Seacord, R. (2018, May 2). Top 10 secure coding practices. Carnegie Mellon University Software Engineering Institute. https://web.archive.org/web/20251029033703/https://wiki.sei.edu/confluence/display/seccode/Top+10+Secure+Coding+Practices?focusedCommentId=88044413
